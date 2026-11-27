@@ -6,5 +6,5 @@ resources:
   - ../../base
 images:
   - name: book-api
-    newName: Gando03/book-api
-    newTag: ecfc168
+    newName: docker.io/gando03/book-api
+    newTag: "ecfc168"
